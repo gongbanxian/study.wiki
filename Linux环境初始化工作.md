@@ -1,4 +1,4 @@
-![init process](imgs/linux_init_process.jpg "init")
+![有关环境初始化的程序](imgs/linux_init_process.jpg "init")
 
 - ***init*** 进程的主要任务是根据 ***/etc/rc*** 文件中设置的信息，执行其中设置的命令，然后根据 ***/etc/inittab*** 文件中的信息，为每一个允许登录的终端设备使用 ***fork()*** 创建一个子进程，并在每个新创建的子进程中运行 ***agetty（getty）*** 程序。
 
